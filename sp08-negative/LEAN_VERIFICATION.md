@@ -26,7 +26,7 @@ theorem sp08_negative_fallatXing :
 Both are in `SP08Proof/Final.lean`. Both do not take any hypothesis.
 
 `sp08_negative_fallatXing` is the entry's own form. `FallatXingAt` states the conjecture as the entry states it:
-there is a symmetric $`B`$ with every entry in $`\{a,1\}`$, $`\operatorname{rank}B=2`$, and $`s(A)\le s(B)`$ for every
+there is a symmetric $`B`$ with every entry in $`\{a,1\}`$, $`\mathrm{rank}\,B=2`$, and $`s(A)\le s(B)`$ for every
 $`A\in\mathcal S_n[a,1]`$.
 
 ```lean
@@ -40,7 +40,7 @@ $`n\ge\max(N,2)`$, and any best block size $`k`$. Then `ExactNegFrom N` gives:
 1. the candidate's spread is exactly $`\sqrt{\texttt{candSq}\,n\,k\,a}`$
 2. every $`A\in\mathcal S_n[a,1]`$ has spread at most that
 3. equality holds if and only if $`A`$ is a simultaneous row–column permutation of a best-size candidate
-4. equality implies $`\operatorname{rank}A=2`$
+4. equality implies $`\mathrm{rank}\,A=2`$
 
 The entry only asks for a rank-two maximizer, and records that it "does not assert that every maximizer has rank
 two", so the equality characterization and the rank statement go beyond the conjecture.
