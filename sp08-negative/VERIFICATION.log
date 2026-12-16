@@ -1,0 +1,21 @@
+Verification log (2026-12-14, 20:31-20:33 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean SP08Proof/Final.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+Result: exit 0. "Build completed successfully (8929 jobs)." No errors.
+
+Transitive axiom report, printed by SP08Proof/Final.lean:
+
+'sp08_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_negative_fallatXing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The same three axioms are reported for the two statement-level theorems and for the Perron-Moment input:
+
+'NLA.Statements.SP08.candidate_entryInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.SP08.exactNegFrom_implies_fallatXing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SP08Inputs.perronMomentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+There are no sorry, native_decide, or custom axioms in SP08Proof/.

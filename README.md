@@ -1,0 +1,31 @@
+# Lean-verified proofs of matrix conjectures
+
+This repository contains proofs of open matrix conjectures, verified in Lean.
+
+| Conjecture | What is proved here | Folder |
+|---|---|---|
+| Fallat–Xing (SP-08), for $`-1< a\le 0`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-negative/`](sp08-negative/) |
+
+## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
+
+The Fallat–Xing conjecture asks how large the spread $`s(A)=\lambda_{\max}(A)-\lambda_{\min}(A)`$ can be among real
+symmetric $`n\times n`$ matrices whose entries all lie in a fixed interval $`[a,1]`$, and predicts that the largest
+spread is always achieved by a rank-two matrix whose entries are all either $`a`$ or $`1`$. It is listed as problem SP-08 in the well-known GitHub repo
+[OpenProblemsInNLA](https://github.com/ajt60gaibb/OpenProblemsInNLA), where it is rated challenging and of interest
+to the community.
+
+Let $`\mathcal S_n[a,1]`$ be those matrices, let $`S_{n,k}(a)`$ be the all-ones $`n\times n`$ matrix with its
+leading $`k\times k`$ principal block replaced by $`a`$'s, and let
+$`Z_{n,k}(a)=n^2+(1-a)\bigl(2nk-(3+a)k^2\bigr)`$.
+
+**Theorem we proved.** Consider any $`-1< a\le 0`$ and $`n\ge 2`$. Let $`k`$ be any block size maximizing
+$`Z_{n,k}(a)`$ over $`0\le k\le n`$; these are the integers nearest $`n/(3+a)`$, so there is one such $`k`$, or two
+tied ones when $`n/(3+a)`$ is a half-integer, and both then give the same spread. Then:
+1. **Maximum spread:** The maximum spread among all matrices in $`\mathcal S_n[a,1]`$ is $`\sqrt{Z_{n,k}(a)}`$.
+2. **Maximizers:** A matrix achieves the maximum spread if and only if it is a simultaneous row–column permutation of
+   $`S_{n,k}(a)`$. When $`n/(3+a)`$ is a half-integer, the maximizers are the permutations of $`S_{n,k}(a)`$ for both
+   values of $`k`$.
+3. **Rank 2:** Every maximizer has rank two.
+
+The details are in [`sp08-negative/README.md`](sp08-negative/README.md), and the write-up is
+[`sp08-negative/paper/sp08_negative.pdf`](sp08-negative/paper/sp08_negative.pdf).
