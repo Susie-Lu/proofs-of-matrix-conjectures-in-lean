@@ -5,6 +5,7 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 | Conjecture | What is proved here | Folder |
 |---|---|---|
 | Fallat–Xing (SP-08), for $`-1< a\le 0`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-negative/`](sp08-negative/) |
+| Fallat–Xing (SP-08), for $`43/50 < a < 1`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-tail/`](sp08-tail/) |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
 
@@ -29,3 +30,9 @@ tied ones when $`n/(3+a)`$ is a half-integer, and both then give the same spread
 
 The details are in [`sp08-negative/README.md`](sp08-negative/README.md), and the write-up is
 [`sp08-negative/paper/sp08_negative.pdf`](sp08-negative/paper/sp08_negative.pdf).
+
+## Proof of the Fallat–Xing conjecture for 43/50 < a < 1
+
+We prove the conjecture for every real $`a`$ with $`43/50 < a < 1`$ and every order $`n\ge 2`$. Combining this result with our above proof for $`-1 < a \le 0`$ and the literature recorded in [SP-08 entry](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/eigenvalues-and-inverse-problems/SP-08/README.md) solves the entire SP-08 conjecture.
+
+The details are in [`sp08-tail/README.md`](sp08-tail/README.md).

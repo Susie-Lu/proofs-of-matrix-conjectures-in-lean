@@ -1,0 +1,21 @@
+Verification log (2026-12-17, 21:57-22:09 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean SP08Tail/Final.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+Result: exit 0. "Build completed successfully (8948 jobs)." All 23 modules of SP08Tail/ compiled with no errors and 17 warnings, all from Mathlib's style linters.
+
+The build peaks near 20.7 GB, so allow about 24 GB of memory. The -DElab.async=false that lakefile.toml passes to the library is what keeps it there, by elaborating each module serially.
+
+Transitive axiom report. Six declarations print their axioms, and every one reports the same three:
+
+'NLA.Statements.SP08.candidate_entryInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.SP08.exactRightFrom_implies_fallatXing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.SP08.publishedInputsRight_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exactRightFrom_two_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_tail_fallatXing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+There are no sorry, native_decide, or custom axioms in SP08Tail/.
