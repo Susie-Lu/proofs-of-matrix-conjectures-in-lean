@@ -1,0 +1,65 @@
+import FastCover
+
+section
+namespace IntervalSpread.WordFlow.Fast
+set_option maxHeartbeats 0
+set_option maxRecDepth 12000
+set_option Elab.async false
+theorem cap12_7_50_0 : Past 12 5000000000 700000000 61061500000 56861500000 := first_clock (by decide)
+theorem cap12_7_50_1 : Past 12 5000000000 700000000 61061500000 57507900000 := extend_clock 56861499999 3553599999 cap12_7_50_0 (by decide) (by decide +kernel)
+theorem cap12_7_50_2 : Past 12 5000000000 700000000 61061500000 57896400000 := extend_clock 57507899999 3165099999 cap12_7_50_1 (by decide) (by decide +kernel)
+theorem cap12_7_50_3 : Past 12 5000000000 700000000 61061500000 58180600000 := extend_clock 57896399999 2880899999 cap12_7_50_2 (by decide) (by decide +kernel)
+theorem cap12_7_50_4 : Past 12 5000000000 700000000 61061500000 58333700000 := extend_clock 58180599999 2727799999 cap12_7_50_3 (by decide) (by decide +kernel)
+theorem cap12_7_50_5 : Past 12 5000000000 700000000 61061500000 58460900000 := extend_clock 58333699999 2600599999 cap12_7_50_4 (by decide) (by decide +kernel)
+theorem cap12_7_50_6 : Past 12 5000000000 700000000 61061500000 58635200000 := extend_clock 58460899999 2426299999 cap12_7_50_5 (by decide) (by decide +kernel)
+theorem cap12_7_50_7 : Past 12 5000000000 700000000 61061500000 58784700000 := extend_clock 58635199999 2276799999 cap12_7_50_6 (by decide) (by decide +kernel)
+theorem cap12_7_50_8 : Past 12 5000000000 700000000 61061500000 58885900000 := extend_clock 58784699999 2175599999 cap12_7_50_7 (by decide) (by decide +kernel)
+theorem cap12_7_50_9 : Past 12 5000000000 700000000 61061500000 58999200000 := extend_clock 58885899999 2062299999 cap12_7_50_8 (by decide) (by decide +kernel)
+theorem cap12_7_50_10 : Past 12 5000000000 700000000 61061500000 59051400000 := extend_clock 58999199999 2010099999 cap12_7_50_9 (by decide) (by decide +kernel)
+theorem cap12_7_50_11 : Past 12 5000000000 700000000 61061500000 59149000000 := extend_clock 59051399999 1912499999 cap12_7_50_10 (by decide) (by decide +kernel)
+theorem cap12_7_50_12 : Past 12 5000000000 700000000 61061500000 59255100000 := extend_clock 59148999999 1806399999 cap12_7_50_11 (by decide) (by decide +kernel)
+theorem cap12_7_50_13 : Past 12 5000000000 700000000 61061500000 59353900000 := extend_clock 59255099999 1707599999 cap12_7_50_12 (by decide) (by decide +kernel)
+theorem cap12_7_50_14 : Past 12 5000000000 700000000 61061500000 59479100000 := extend_clock 59353899999 1582399999 cap12_7_50_13 (by decide) (by decide +kernel)
+theorem cap12_7_50_15 : Past 12 5000000000 700000000 61061500000 59576300000 := extend_clock 59479099999 1485199999 cap12_7_50_14 (by decide) (by decide +kernel)
+theorem cap12_7_50_16 : Past 12 5000000000 700000000 61061500000 59770200000 := extend_clock 59576299999 1291299999 cap12_7_50_15 (by decide) (by decide +kernel)
+theorem cap12_7_50_17 : Past 12 5000000000 700000000 61061500000 60000000000 := extend_clock 59770199999 1061499999 cap12_7_50_16 (by decide) (by decide +kernel)
+theorem cap12_7_50 : Cap 12 (7/50) (122123/10000) := finish_clock cap12_7_50_17 (by decide) (by norm_num) (by norm_num)
+
+theorem cap12_4_7_0 : Past 12 700000000 400000000 9039200000 6639200000 := first_clock (by decide)
+theorem cap12_4_7_1 : Past 12 700000000 400000000 9039200000 7008500000 := extend_clock 6639199999 2030699999 cap12_4_7_0 (by decide) (by decide +kernel)
+theorem cap12_4_7_2 : Past 12 700000000 400000000 9039200000 7219700000 := extend_clock 7008499999 1819499999 cap12_4_7_1 (by decide) (by decide +kernel)
+theorem cap12_4_7_3 : Past 12 700000000 400000000 9039200000 7369800000 := extend_clock 7219699999 1669399999 cap12_4_7_2 (by decide) (by decide +kernel)
+theorem cap12_4_7_4 : Past 12 700000000 400000000 9039200000 7480200000 := extend_clock 7369799999 1558999999 cap12_4_7_3 (by decide) (by decide +kernel)
+theorem cap12_4_7_5 : Past 12 700000000 400000000 9039200000 7551200000 := extend_clock 7480199999 1487999999 cap12_4_7_4 (by decide) (by decide +kernel)
+theorem cap12_4_7_6 : Past 12 700000000 400000000 9039200000 7607500000 := extend_clock 7551199999 1431699999 cap12_4_7_5 (by decide) (by decide +kernel)
+theorem cap12_4_7_7 : Past 12 700000000 400000000 9039200000 7683000000 := extend_clock 7607499999 1356199999 cap12_4_7_6 (by decide) (by decide +kernel)
+theorem cap12_4_7_8 : Past 12 700000000 400000000 9039200000 7731300000 := extend_clock 7682999999 1307899999 cap12_4_7_7 (by decide) (by decide +kernel)
+theorem cap12_4_7_9 : Past 12 700000000 400000000 9039200000 7786600000 := extend_clock 7731299999 1252599999 cap12_4_7_8 (by decide) (by decide +kernel)
+theorem cap12_4_7_10 : Past 12 700000000 400000000 9039200000 7839600000 := extend_clock 7786599999 1199599999 cap12_4_7_9 (by decide) (by decide +kernel)
+theorem cap12_4_7_11 : Past 12 700000000 400000000 9039200000 7890000000 := extend_clock 7839599999 1149199999 cap12_4_7_10 (by decide) (by decide +kernel)
+theorem cap12_4_7_12 : Past 12 700000000 400000000 9039200000 7946300000 := extend_clock 7889999999 1092899999 cap12_4_7_11 (by decide) (by decide +kernel)
+theorem cap12_4_7_13 : Past 12 700000000 400000000 9039200000 7967200000 := extend_clock 7946299999 1071999999 cap12_4_7_12 (by decide) (by decide +kernel)
+theorem cap12_4_7_14 : Past 12 700000000 400000000 9039200000 8047400000 := extend_clock 7967199999 991799999 cap12_4_7_13 (by decide) (by decide +kernel)
+theorem cap12_4_7_15 : Past 12 700000000 400000000 9039200000 8126200000 := extend_clock 8047399999 912999999 cap12_4_7_14 (by decide) (by decide +kernel)
+theorem cap12_4_7_16 : Past 12 700000000 400000000 9039200000 8190000000 := extend_clock 8126199999 849199999 cap12_4_7_15 (by decide) (by decide +kernel)
+theorem cap12_4_7_17 : Past 12 700000000 400000000 9039200000 8330600000 := extend_clock 8189999999 708599999 cap12_4_7_16 (by decide) (by decide +kernel)
+theorem cap12_4_7_18 : Past 12 700000000 400000000 9039200000 8400000000 := extend_clock 8330599999 639199999 cap12_4_7_17 (by decide) (by decide +kernel)
+theorem cap12_4_7 : Cap 12 (4/7) (11299/875) := finish_clock cap12_4_7_18 (by decide) (by norm_num) (by norm_num)
+
+theorem cap12_1_1_0 : Past 12 100000000 100000000 1383200000 783200000 := first_clock (by decide)
+theorem cap12_1_1_1 : Past 12 100000000 100000000 1383200000 875500000 := extend_clock 783199999 507699999 cap12_1_1_0 (by decide) (by decide +kernel)
+theorem cap12_1_1_2 : Past 12 100000000 100000000 1383200000 929000000 := extend_clock 875499999 454199999 cap12_1_1_1 (by decide) (by decide +kernel)
+theorem cap12_1_1_3 : Past 12 100000000 100000000 1383200000 967500000 := extend_clock 928999999 415699999 cap12_1_1_2 (by decide) (by decide +kernel)
+theorem cap12_1_1_4 : Past 12 100000000 100000000 1383200000 993400000 := extend_clock 967499999 389799999 cap12_1_1_3 (by decide) (by decide +kernel)
+theorem cap12_1_1_5 : Past 12 100000000 100000000 1383200000 1013300000 := extend_clock 993399999 369899999 cap12_1_1_4 (by decide) (by decide +kernel)
+theorem cap12_1_1_6 : Past 12 100000000 100000000 1383200000 1036700000 := extend_clock 1013299999 346499999 cap12_1_1_5 (by decide) (by decide +kernel)
+theorem cap12_1_1_7 : Past 12 100000000 100000000 1383200000 1057800000 := extend_clock 1036699999 325399999 cap12_1_1_6 (by decide) (by decide +kernel)
+theorem cap12_1_1_8 : Past 12 100000000 100000000 1383200000 1076400000 := extend_clock 1057799999 306799999 cap12_1_1_7 (by decide) (by decide +kernel)
+theorem cap12_1_1_9 : Past 12 100000000 100000000 1383200000 1098600000 := extend_clock 1076399999 284599999 cap12_1_1_8 (by decide) (by decide +kernel)
+theorem cap12_1_1_10 : Past 12 100000000 100000000 1383200000 1128400000 := extend_clock 1098599999 254799999 cap12_1_1_9 (by decide) (by decide +kernel)
+theorem cap12_1_1_11 : Past 12 100000000 100000000 1383200000 1163500000 := extend_clock 1128399999 219699999 cap12_1_1_10 (by decide) (by decide +kernel)
+theorem cap12_1_1_12 : Past 12 100000000 100000000 1383200000 1200000000 := extend_clock 1163499999 183199999 cap12_1_1_11 (by decide) (by decide +kernel)
+theorem cap12_1_1 : Cap 12 (1/1) (1729/125) := finish_clock cap12_1_1_12 (by decide) (by norm_num) (by norm_num)
+
+end IntervalSpread.WordFlow.Fast
+end

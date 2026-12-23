@@ -6,6 +6,7 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 |---|---|---|
 | Fallat–Xing (SP-08), for $`-1< a\le 0`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-negative/`](sp08-negative/) |
 | Fallat–Xing (SP-08), for $`43/50 < a < 1`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-tail/`](sp08-tail/) |
+| Fallat–Xing (SP-08), for every $`a\in[-1,1)`$ | The whole conjecture as one theorem | [`sp08-full/`](sp08-full/) |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
 
@@ -36,3 +37,12 @@ The details are in [`sp08-negative/README.md`](sp08-negative/README.md), and the
 We prove the conjecture for every real $`a`$ with $`43/50 < a < 1`$ and every order $`n\ge 2`$. Combining this result with our above proof for $`-1 < a \le 0`$ and the literature recorded in [SP-08 entry](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/eigenvalues-and-inverse-problems/SP-08/README.md) solves the entire SP-08 conjecture.
 
 The details are in [`sp08-tail/README.md`](sp08-tail/README.md).
+
+## Proof of the full Fallat–Xing conjecture, for every −1 ≤ a < 1
+
+We prove the entire conjecture, as one Lean theorem with no hypotheses. In fact, our proof shows a stronger result:
+we identify the exact maximum spread and every matrix achieving it, and we show that *every* such matrix has rank two.
+The proof combines the two proofs above into one: the main argument of each is extended to the range $`0<a\le 43/50`$
+between them, with the small orders checked one by one, and a new argument handles the endpoint $`a=-1`$.
+
+The details are in [`sp08-full/README.md`](sp08-full/README.md).

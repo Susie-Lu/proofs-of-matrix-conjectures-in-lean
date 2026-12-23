@@ -1,0 +1,32 @@
+Verification log (2026-12-22, 15:30-15:47 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean SP08Full/Full.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+The run started from a fresh copy of this folder, on a Linux machine with 20 cores, with the whole run in a cgroup capped at 48 GB.
+
+Result: exit 0. "Build completed successfully (9010 jobs)." All 86 modules of SP08Full/ compiled with no errors and 220 warnings: 188 from Mathlib's linters (style, unused variables and tactics) and 32 notices of deprecated Mathlib names.
+
+The run took 16 min 59 s and peaked at 34.5 GB in total, so allow about 40 GB of memory. The -DElab.async=false that lakefile.lean passes to the library elaborates each module serially, which keeps the large certificate modules within that.
+
+Transitive axiom report. The last four lines are printed by verify.sh's final step; the lines before them are printed by the #print axioms commands in the modules during the build. Every one reports the same three axioms:
+
+'NLA.Statements.SP08.candidate_entryInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.SP08.exactNegFrom_implies_fallatXing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.SP08.biborski_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SP08InputsNeg.perronMomentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_negative_fallatXing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'sp08_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+There are no sorry, native_decide, or custom axioms in SP08Full/.
