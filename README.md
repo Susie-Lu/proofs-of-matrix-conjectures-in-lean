@@ -7,6 +7,8 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 | Fallat–Xing (SP-08), for $`-1< a\le 0`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-negative/`](sp08-negative/) |
 | Fallat–Xing (SP-08), for $`43/50 < a < 1`$ | The exact maximum spread, every matrix achieving it, and rank two — for every order $`n\ge 2`$ | [`sp08-tail/`](sp08-tail/) |
 | Fallat–Xing (SP-08), for every $`a\in[-1,1)`$ | The whole conjecture as one theorem | [`sp08-full/`](sp08-full/) |
+| RILU conditioning for the Neumann problem on smooth planar domains (IE-24) | Proved, on every smooth planar domain; the same proof gives the two-dimensional case of IE-25 | [`ie24-smooth-domains/`](ie24-smooth-domains/) |
+| Perturbed MILU conditioning for Neumann problems in two and three dimensions (IE-25) | Disproved: it fails for the unit ball in three dimensions | [`ie25-3d-counterexample/`](ie25-3d-counterexample/) |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
 
@@ -46,3 +48,11 @@ The proof combines the two proofs above into one: the main argument of each is e
 between them, with the small orders checked one by one, and a new argument handles the endpoint $`a=-1`$.
 
 The details are in [`sp08-full/README.md`](sp08-full/README.md).
+
+## Proof of IE-24: RILU conditioning for the Neumann problem on smooth planar domains
+
+We prove the [IE-24](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/2276c87c04c85b6ecf18a35b2acc8a8a99266e57/linear-systems-and-elimination/IE-24/README.md) conjecture on every smooth planar domain. Note that the same proof shows that the two-dimensional case of IE-25 holds. The details are in [`ie24-smooth-domains/README.md`](ie24-smooth-domains/README.md).
+
+## Counterexample to IE-25: perturbed MILU conditioning for Neumann problems in two and three dimensions
+
+We show that the [IE-25](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/2276c87c04c85b6ecf18a35b2acc8a8a99266e57/linear-systems-and-elimination/IE-25/README.md) conjecture is false: it fails for the unit ball in three dimensions. The details are in [`ie25-3d-counterexample/README.md`](ie25-3d-counterexample/README.md).

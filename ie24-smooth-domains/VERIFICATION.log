@@ -1,0 +1,16 @@
+Verification log (2026-12-23, 15:39-15:42 EST)
+
+The command, run from this folder in a fresh copy (no build outputs, no local Mathlib; `lake` cloned the pinned
+dependencies and `lake exe cache get` downloaded the prebuilt Mathlib):
+  ./verify.sh          # lake exe cache get && lake build && lake env lean IE24Planar/Axioms.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+Result: exit 0. "Build completed successfully (8963 jobs)." No errors and no warnings. 2 min 41 s on 20 cores.
+
+Transitive axiom report, printed by IE24Planar/Axioms.lean:
+
+'NLA.Statements.IE24Planar.bounds_for_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.IE24Planar.planar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+There are no sorry, native_decide, or custom axioms in IE24Planar/.
