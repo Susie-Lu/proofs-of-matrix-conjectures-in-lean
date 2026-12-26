@@ -9,6 +9,7 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 | Fallat–Xing (SP-08), for $`43/50 < a < 1`$ | Proved the conjecture for $`43/50 < a < 1`$ | [`sp08-tail/`](sp08-tail/) | [PR #462](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/462) |
 | RILU conditioning for the Neumann problem on smooth planar domains (IE-24) | Proved the whole conjecture | [`ie24-smooth-domains/`](ie24-smooth-domains/) | [PR #477](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/477) |
 | Perturbed MILU conditioning for Neumann problems in two and three dimensions (IE-25) | Disproved: it fails for the unit ball in three dimensions | [`ie25-3d-counterexample/`](ie25-3d-counterexample/) | [PR #477](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/477) |
+| Critical exponent of GDN matrices (MF-15), for $`n=6`$ | Proved the conjecture for $`n=6`$: $`\mathrm{CE}_6\le 8`$, so $`\mathrm{CE}_6=8`$ with Colbrook's lower bound | [`mf15-ce6/`](mf15-ce6/) | — |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
 
@@ -56,3 +57,12 @@ We prove the [IE-24](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/2276c8
 ## Counterexample to IE-25: perturbed MILU conditioning for Neumann problems in two and three dimensions
 
 We show that the [IE-25](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/2276c87c04c85b6ecf18a35b2acc8a8a99266e57/linear-systems-and-elimination/IE-25/README.md) conjecture is false: it fails for the unit ball in three dimensions. The details are in [`ie25-3d-counterexample/README.md`](ie25-3d-counterexample/README.md).
+
+## Proof that the critical exponent for 6 × 6 GDN matrices is 8
+
+[MF-15](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/948b4acd40fdc5ff849adb5a64266d2e43eb4f77/matrix-functions-and-stability/MF-15/README.md)
+asks, following Han, Johnson and Paparella, whether the critical exponent $`\mathrm{CE}_n`$ of generalized doubly
+nonnegative (GDN) $`n\times n`$ matrices equals $`2(n-2)`$. Here $`\mathrm{CE}_n`$ is the smallest $`c`$ such that $`A^t`$ is entrywise
+nonnegative for every such $`A`$ and every real $`t>c`$. We prove $`\mathrm{CE}_6\le 8`$; together with Colbrook's
+lower bound, this gives $`\mathrm{CE}_6=8`$, so the answer is yes for $`n=6`$. The details are in
+[`mf15-ce6/README.md`](mf15-ce6/README.md).

@@ -1,0 +1,17 @@
+Verification log (2026-12-25, 20:05-20:12 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean MF15Proof/Final.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+The run started from a fresh copy of this folder with no build directory, so every module in MF15Proof/ was compiled.
+
+Result: exit 0. "Build completed successfully (8997 jobs)." No errors.
+
+Transitive axiom report, printed by MF15Proof/Final.lean:
+
+'mf15_ce6_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mf15_CE6_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The build reports 31 linter warnings (unused section variables and one `simpa` suggestion). They do not affect the proof.
