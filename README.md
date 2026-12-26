@@ -7,8 +7,8 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 | Fallat–Xing (SP-08), for every $`a\in[-1,1)`$ | Proved the whole conjecture | [`sp08-full/`](sp08-full/) | Combination of [Issue #449](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/449) and [PR #462](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/462) |
 | Fallat–Xing (SP-08), for $`-1< a\le 0`$ | Proved the conjecture for $`-1< a\le 0`$ | [`sp08-negative/`](sp08-negative/) | [Issue #449](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/449) |
 | Fallat–Xing (SP-08), for $`43/50 < a < 1`$ | Proved the conjecture for $`43/50 < a < 1`$ | [`sp08-tail/`](sp08-tail/) | [PR #462](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/462) |
-| RILU conditioning for the Neumann problem on smooth planar domains (IE-24) | Proved the whole conjecture | [`ie24-smooth-domains/`](ie24-smooth-domains/) | [PR #477](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/477) |
-| Perturbed MILU conditioning for Neumann problems in two and three dimensions (IE-25) | Disproved: it fails for the unit ball in three dimensions | [`ie25-3d-counterexample/`](ie25-3d-counterexample/) | [PR #477](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/477) |
+| RILU conditioning for the Neumann problem on smooth planar domains (IE-24) | Proved the whole conjecture | [`ie24-smooth-domains/`](ie24-smooth-domains/) | [Issue #476](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/476) |
+| Perturbed MILU conditioning for Neumann problems in two and three dimensions (IE-25) | Disproved: it fails for the unit ball in three dimensions | [`ie25-3d-counterexample/`](ie25-3d-counterexample/) | [Issue #476](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/476) |
 | Critical exponent of GDN matrices (MF-15), for $`n=6`$ | Proved the conjecture for $`n=6`$: $`\mathrm{CE}_6\le 8`$, so $`\mathrm{CE}_6=8`$ with Colbrook's lower bound | [`mf15-ce6/`](mf15-ce6/) | [PR #487](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/487) |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
