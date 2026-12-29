@@ -33,8 +33,8 @@ In particular, the Fallat–Xing conjecture holds for every $`n\ge 2`$ and every
 
 **Notes:**
 - In Lean, the conjecture is `sp08_full`, and the theorem is `sp08_minus_one` ($`a=-1`$), `sp08_negative`
-  ($`-1<a\le 0`$) and `sp08_positive` ($`0<a<1`$). All of it is proved in Lean, except the description of the best
-  sizes at $`a=-1`$ (the integers nearest $`n/2`$), which is elementary and proved in the paper.
+  ($`-1<a\le 0`$) and `sp08_positive` ($`0<a<1`$); the description of the best sizes is `sp08_best_sizes`. All of
+  it is proved in Lean.
 - X. Zhan determined the maximum at $`a=-1`$ (SIAM J. Matrix Anal. Appl. 27 (2006)).
 - The proof uses two results from the literature, and we prove both in Lean: Biborski's endpoint theorem (Linear
   Algebra Appl. 632 (2022), Theorem 5) and the Perron–Moment bound (N. Sahraneshinsamani, preprint, 2026, §4.1).
@@ -73,6 +73,7 @@ block form of $`S_{n,k}(-1)`$ up to sign changes.
 |---|---|
 | `SP08Full/Defs.lean` | The definitions and the conjecture as SP-08 states it (`Target`) |
 | `SP08Full/Full.lean` | The final theorem `sp08_full` |
+| `SP08Full/BestSizes.lean` | The best sizes: `sp08_best_sizes` |
 | `SP08Full/TailInputs.lean`, `SP08Full/NegHalf/Inputs.lean` | Biborski's endpoint theorem; the Perron–Moment bound |
 | The other files in `SP08Full/` | The proof for each range of $`a`$, as in the table above |
 | `LEAN_VERIFICATION.md` | The toolchain, how the statement matches SP-08, and the axiom report |
@@ -89,8 +90,10 @@ Expected output:
 'sp08_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'sp08_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'sp08_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_best_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
-The build takes about 17 minutes on 20 cores and peaks near 35 GB, so allow about 40 GB of memory (see `VERIFICATION.log`).
+The build takes about 18 minutes on 10 CPU threads and peaks near 32 GB, so allow about 40 GB of memory (see
+`VERIFICATION.log`).
 
 ## How the statement matches SP-08
 | Lean | Meaning |

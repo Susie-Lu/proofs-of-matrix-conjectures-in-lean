@@ -20,6 +20,7 @@ lean_lib SP08Full where
     .one `ChartChecks,
     .one `CliquePlanes,
     .one `CoefficientTests,
+    .one `BestSizes,
     .one `Coverage,
     .one `Defs,
     .one `EdgeCover,

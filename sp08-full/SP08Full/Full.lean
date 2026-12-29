@@ -2,6 +2,7 @@ import Positive
 import NegHalf.Final
 import MinusOne.Endpoint
 import MinusOne.Classification
+import BestSizes
 
 /-! # SP-08 (Fallat–Xing), the full target: every order `n ≥ 2` and every `a ∈ [−1, 1)`
 
@@ -69,3 +70,4 @@ theorem sp08_minus_one : NLA.Statements.SP08.ExactMinusOneFrom 2 := MinusOne.exa
 #print axioms sp08_negative
 #print axioms sp08_positive
 #print axioms sp08_minus_one
+#print axioms sp08_best_sizes

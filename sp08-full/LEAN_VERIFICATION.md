@@ -60,6 +60,16 @@ The entry only asks for one rank-two maximizer, and notes that it "does not asse
 two", so parts 2 and 3 go beyond the conjecture. The full correspondence with the entry is in
 [README § How the statement matches SP-08](README.md#how-the-statement-matches-sp-08).
 
+### The best sizes
+
+```lean
+theorem sp08_best_sizes (n : ℕ) (hn : 2 ≤ n) (a : ℝ) (ha : -1 ≤ a) (ha1 : a < 1) : …   -- (SP08Full/BestSizes.lean)
+```
+
+It proves the last sentence of the theorem in [README § Main Result](README.md#main-result): $`k`$ is a best size
+exactly when $`k\le n`$ and $`\lvert k-n/(3+a)\rvert\le 1/2`$; the best sizes are $`m`$ and $`m+1`$ when
+$`n/(3+a)=m+1/2`$ for an integer $`m`$, and there is exactly one best size otherwise.
+
 ### The two inputs from the literature
 
 The proof uses two published results, and proves both in Lean:
@@ -79,19 +89,21 @@ In Lean, the proof for $`0<a<1`$ takes these two results as a hypothesis `Publis
 cd sp08-full && ./verify.sh      # lake exe cache get && lake build && lake env lean SP08Full/Full.lean
 ```
 
-`VERIFICATION.log` records the output when I ran `./verify.sh` from a fresh copy. It took about 17 minutes on 20
-cores and peaked at 34.5 GB, so allow about 40 GB of memory. The option `-DElab.async=false` in `lakefile.lean` keeps
+`VERIFICATION.log` records the output when I ran `./verify.sh` from a fresh copy. It took about 18 minutes on 10
+CPU threads and peaked at 31.8 GB, so allow about 40 GB of memory. The option `-DElab.async=false` in `lakefile.lean` keeps
 the memory at that level.
 
 ## Transitive axiom report
 
-`SP08Full/Full.lean` ends with `#print axioms` for the target theorem and the three stronger ones:
+`SP08Full/Full.lean` ends with `#print axioms` for the target theorem, the three stronger ones and
+`sp08_best_sizes`:
 
 ```
 'sp08_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 'sp08_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'sp08_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'sp08_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sp08_best_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 These are Lean's three standard foundational axioms, so nothing relies on `sorryAx`, unproved custom axioms, or native
