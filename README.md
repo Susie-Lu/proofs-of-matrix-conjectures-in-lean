@@ -10,6 +10,7 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 | RILU conditioning for the Neumann problem on smooth planar domains (IE-24) | Proved the whole conjecture | [`ie24-smooth-domains/`](ie24-smooth-domains/) | [Issue #476](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/476) |
 | Perturbed MILU conditioning for Neumann problems in two and three dimensions (IE-25) | Disproved: it fails for the unit ball in three dimensions | [`ie25-3d-counterexample/`](ie25-3d-counterexample/) | [Issue #476](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/476) |
 | Critical exponent of GDN matrices (MF-15), for $`n=6`$ | Proved the conjecture for $`n=6`$: $`\mathrm{CE}_6\le 8`$, so $`\mathrm{CE}_6=8`$ with Colbrook's lower bound | [`mf15-ce6/`](mf15-ce6/) | [PR #487](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/487) |
+| Five-square conjecture for permutation-invariant biquadratic forms (PF-09) | Disproved: the form $`9\lVert x\rVert^2\lVert y\rVert^2-(x_1+x_2+x_3)^2(y_1+y_2+y_3)^2`$ is a sum of six squares $`(x^TB_jy)^2`$ but not of five | [`pf09-counterexample/`](pf09-counterexample/) | |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
 
@@ -66,3 +67,9 @@ nonnegative (GDN) $`n\times n`$ matrices equals $`2(n-2)`$. Here $`\mathrm{CE}_n
 nonnegative for every such $`A`$ and every real $`t>c`$. We prove $`\mathrm{CE}_6\le 8`$; together with Colbrook's
 lower bound, this gives $`\mathrm{CE}_6=8`$, so the answer is yes for $`n=6`$. The details are in
 [`mf15-ce6/README.md`](mf15-ce6/README.md).
+
+## Counterexample to PF-09: the five-square conjecture for permutation-invariant biquadratic forms
+
+We show that the [PF-09](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/nonnegative-and-positive-factorizations/PF-09/README.md)
+conjecture is false: the form $`9\|x\|^2\|y\|^2-(x_1+x_2+x_3)^2(y_1+y_2+y_3)^2`$ is a counterexample. The details are
+in [`pf09-counterexample/README.md`](pf09-counterexample/README.md).

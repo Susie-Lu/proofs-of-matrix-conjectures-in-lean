@@ -1,0 +1,19 @@
+Verification log (2026-12-30, 17:41-17:43 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean PF09Proof/Final.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+The run started from a fresh copy of this folder with no build directory, so every module in PF09Proof/ was compiled.
+
+Result: exit 0. "Build completed successfully (8929 jobs)." No errors and no warnings. Wall time 1 min 31 s, including
+`lake exe cache get`. Peak memory about 7 GB.
+
+Transitive axiom report, printed by PF09Proof/Final.lean:
+
+'pf09_fiveSquares_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pf09_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+A fresh kernel replay of the same build also passed: `lake env leanchecker --fresh PF09Proof` exited 0
+(30 December 2026, about 20 minutes).
