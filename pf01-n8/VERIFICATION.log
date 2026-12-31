@@ -1,0 +1,17 @@
+Verification log (2026-12-30, 11:08-11:12 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean PF01Proof/Final.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+The run started from a fresh copy of this folder with no build directory, so every module in PF01Proof/ was compiled.
+
+Result: exit 0. "Build completed successfully (8995 jobs)." No errors and no warnings. Wall time 3 min 9 s, including
+`lake exe cache get`. Peak memory about 7 GB.
+
+Transitive axiom report, printed by PF01Proof/Final.lean:
+
+'pf01_fiveFrom_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pf01_psdRank_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NLA.Statements.PF01.Witness.hasPSD_five_four' depends on axioms: [propext, Classical.choice, Quot.sound]
