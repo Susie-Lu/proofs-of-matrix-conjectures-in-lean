@@ -12,6 +12,8 @@ This repository contains proofs of open matrix conjectures, verified in Lean.
 | Critical exponent of GDN matrices (MF-15), for $`n=6`$ | Proved the conjecture for $`n=6`$: $`\mathrm{CE}_6\le 8`$, so $`\mathrm{CE}_6=8`$ with Colbrook's lower bound | [`mf15-ce6/`](mf15-ce6/) | [PR #487](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/487) |
 | Five-square conjecture for permutation-invariant biquadratic forms (PF-09) | Disproved: the form $`9\lVert x\rVert^2\lVert y\rVert^2-(x_1+x_2+x_3)^2(y_1+y_2+y_3)^2`$ is a sum of six squares $`(x^TB_jy)^2`$ but not of five | [`pf09-counterexample/`](pf09-counterexample/) | [PR #517](https://github.com/ajt60gaibb/OpenProblemsInNLA/pull/517) |
 | PSD rank of the subset-intersection matrices (PF-01), for $`n=8`$ | Proved $`\mathop{\mathrm{rank}}\nolimits_{\rm psd}(M^{(n)})\ge 5`$ for every $`n\ge 8`$. This is tight at $`n=8`$, i.e. $`\mathop{\mathrm{rank}}\nolimits_{\rm psd}(M^{(8)})=5`$ | [`pf01-n8/`](pf01-n8/) | |
+| Spectral support of a four-step restarted cycle (IE-53) | Proved: cycles with three and with four components exist, and the attainable $`\lambda`$ are characterized | [`ie53-restarted-cycles/`](ie53-restarted-cycles/) | |
+| Three positive definite factors against every grouped order in dimension two (MI-41) | Answered yes: the word $`CBCBA^2`$ in three explicit positive definite $`2\times2`$ matrices has a larger spectral norm than every grouped product $`X^2Y^2Z^2`$ | [`mi41-counterexample/`](mi41-counterexample/) | |
 
 ## Proof of the Fallat–Xing conjecture for −1 < a ≤ 0
 
@@ -80,3 +82,16 @@ in [`pf09-counterexample/README.md`](pf09-counterexample/README.md).
 We prove that the real PSD rank of the subset-intersection matrix $`M^{(n)}`$ in [PF-01](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/nonnegative-and-positive-factorizations/PF-01/README.md)
 is at least $`5`$ for every $`n\ge 8`$. Combined with Colbrook's upper bound, this implies
 $`\mathop{\mathrm{rank}}\nolimits_{\rm psd}(M^{(8)})=5`$. The details are in [`pf01-n8/README.md`](pf01-n8/README.md).
+
+## Proof of IE-53: spectral support of a four-step restarted cycle
+
+We answer both parts of the [IE-53](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/linear-systems-and-elimination/IE-53/README.md)
+question: cycles $`F(F(v))=\lambda v`$ with components in three and in four eigenspaces exist, and the attainable
+$`\lambda`$ are characterized. The details are in [`ie53-restarted-cycles/README.md`](ie53-restarted-cycles/README.md).
+
+## Answer to MI-41: three positive definite factors can beat every grouped order in dimension two
+
+We answer the [MI-41](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/matrix-inequalities-and-norms/MI-41/README.md)
+question: for three explicit positive definite $`2\times2`$ matrices $`A,B,C`$, the word $`CBCBA^2`$ has a larger
+spectral norm than each of the six grouped products $`X^2Y^2Z^2`$. The details are in
+[`mi41-counterexample/README.md`](mi41-counterexample/README.md).

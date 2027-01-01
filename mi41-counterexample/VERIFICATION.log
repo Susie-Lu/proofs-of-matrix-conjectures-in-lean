@@ -1,0 +1,20 @@
+Verification log (2026-12-31, 22:31-22:33 EST)
+
+The command to run from this folder:
+  ./verify.sh          # lake exe cache get && lake build && lake env lean MI41Proof/Final.lean
+
+We use Lean 4.34.1 (lean-toolchain) and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. All dependencies are pinned in lake-manifest.json.
+
+The run started from a fresh copy of this folder with no build directory, so every module in MI41Proof/ was compiled.
+
+Result: exit 0. "Build completed successfully (8929 jobs)." No errors and no warnings. Wall time 1 min 56 s, including
+`lake exe cache get`.
+
+Transitive axiom report, printed by MI41Proof/Final.lean:
+
+'mi41_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mi41_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mi41_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+A fresh kernel replay of the same build also passed: `lake env leanchecker --fresh MI41Proof` exited 0
+(31 December 2026, about 20 minutes).
